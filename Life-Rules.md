@@ -1,4 +1,7 @@
 Classes for life rules descriptions
 
-    int a = 0;
-    int b = a++;
+    public interface ILifeRule
+    {
+        int GetCellStatus(int neighbors, int currentStatus);
+        string description { get; }
+    }
